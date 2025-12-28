@@ -1,0 +1,4 @@
+OSPFv2 Routing
+
+The OSPFv2 module is a cleanroom implementation of the OSPFv2 routing
+protocol (rfc 2328), programmed by Andras Babos. 
